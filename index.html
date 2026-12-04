@@ -1,0 +1,490 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+
+<!-- ==================================================
+     01. НАСТРОЙКИ ДОКУМЕНТА
+=================================================== -->
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <meta name="theme-color" content="#29251F">
+
+    <title>Дело №025 | Цифровой архив</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="scripts.js" defer></script>
+</head>
+
+<body>
+
+    <!-- ==================================================
+         02. ШАПКА САЙТА
+    =================================================== -->
+
+    <header class="archive-header">
+        <div class="header-container">
+
+            <div class="header-eyebrow">
+                Закрытая информационная система
+            </div>
+
+            <div class="header-title">
+                ЦИФРОВОЙ АРХИВ
+            </div>
+
+            <div class="header-meta">
+
+                <span class="case-number">
+                    ДЕЛО №025
+                </span>
+
+                <span class="access-status">
+                    <span class="status-dot"></span>
+                    Ограниченный доступ
+                </span>
+
+            </div>
+
+        </div>
+    </header>
+
+
+    <!-- ==================================================
+         03. НАВИГАЦИЯ
+    =================================================== -->
+
+    <nav class="archive-navigation" id="archive-navigation">
+
+        <div class="navigation-container">
+
+            <button
+                type="button"
+                class="navigation-back"
+                id="back-button"
+                hidden>
+                ← Назад
+            </button>
+
+            <button
+                type="button"
+                class="navigation-home"
+                data-page="home">
+                Главная
+            </button>
+
+            <span class="navigation-separator">/</span>
+
+            <span id="current-page-name">
+                Материалы расследования
+            </span>
+
+        </div>
+
+    </nav>
+
+
+    <!-- ==================================================
+         04. ОСНОВНАЯ ОБЛАСТЬ
+    =================================================== -->
+
+    <main class="archive-main" id="archive-main">
+
+
+        <!-- ==================================================
+             05. ГЛАВНАЯ СТРАНИЦА АРХИВА
+        =================================================== -->
+
+        <section class="page active" id="page-home">
+
+            <div class="page-heading">
+
+                <div class="document-meta">
+
+                    <span>
+                        АРХИВНОЕ ПРОИЗВОДСТВО / 025
+                    </span>
+
+                    <span class="stamp" id="case-status">
+                        ДЕЛО ОТКРЫТО
+                    </span>
+
+                </div>
+
+                <h1>Материалы расследования</h1>
+
+                <p class="page-description">
+                    Изучите доступные архивные материалы
+                    для восстановления обстоятельств
+                    происшествия.
+                </p>
+
+            </div>
+
+
+            <!-- 05.1. Разделы цифрового архива -->
+
+            <div class="archive-grid">
+
+                <button class="archive-card"
+                        data-page="videos">
+
+                    <span class="card-top">
+                        <span class="card-category">
+                            ВИДЕОАРХИВ
+                        </span>
+                        <span class="card-number">01</span>
+                    </span>
+
+                    <span class="card-title">
+                        Видеозаписи
+                    </span>
+
+                    <span class="card-description">
+                        4 архивных фрагмента
+                    </span>
+
+                    <span class="card-action">
+                        Открыть материалы →
+                    </span>
+
+                </button>
+
+
+                <button class="archive-card"
+                        data-page="analytics">
+
+                    <span class="card-top">
+                        <span class="card-category">
+                            ЭКСПЕРТИЗА
+                        </span>
+                        <span class="card-number">02</span>
+                    </span>
+
+                    <span class="card-title">
+                        Аналитические заключения
+                    </span>
+
+                    <span class="card-description">
+                        4 документа
+                    </span>
+
+                    <span class="card-action">
+                        Открыть материалы →
+                    </span>
+
+                </button>
+
+
+                <button class="archive-card"
+                        data-page="permissions">
+
+                    <span class="card-top">
+                        <span class="card-category">
+                            КОНТРОЛЬ ДОСТУПА
+                        </span>
+                        <span class="card-number">03</span>
+                    </span>
+
+                    <span class="card-title">
+                        Реестр разрешений
+                    </span>
+
+                    <span class="card-description">
+                        5 архивных записей
+                    </span>
+
+                    <span class="card-action">
+                        Открыть реестр →
+                    </span>
+
+                </button>
+
+
+                <button class="archive-card"
+                        data-page="correspondence">
+
+                    <span class="card-top">
+                        <span class="card-category">
+                            КОММУНИКАЦИИ
+                        </span>
+                        <span class="card-number">04</span>
+                    </span>
+
+                    <span class="card-title">
+                        Переписка
+                    </span>
+
+                    <span class="card-description">
+                        4 цепочки сообщений
+                    </span>
+
+                    <span class="card-action">
+                        Открыть материалы →
+                    </span>
+
+                </button>
+
+
+                <button class="archive-card"
+                        data-page="events">
+
+                    <span class="card-top">
+                        <span class="card-category">
+                            ХРОНОЛОГИЯ
+                        </span>
+                        <span class="card-number">05</span>
+                    </span>
+
+                    <span class="card-title">
+                        Журнал событий
+                    </span>
+
+                    <span class="card-description">
+                        23 архивные записи
+                    </span>
+
+                    <span class="card-action">
+                        Открыть журнал →
+                    </span>
+
+                </button>
+
+
+                <button class="archive-card archive-card-accent"
+                        data-page="reconstruction">
+
+                    <span class="card-top">
+                        <span class="card-category">
+                            СЛЕДСТВЕННОЕ ЗАДАНИЕ
+                        </span>
+                        <span class="card-number">06</span>
+                    </span>
+
+                    <span class="card-title">
+                        Реконструкция
+                    </span>
+
+                    <span class="card-description">
+                        Восстановление последовательности событий
+                    </span>
+
+                    <span class="card-action">
+                        Начать реконструкцию →
+                    </span>
+
+                </button>
+
+            </div>
+
+
+            <!-- 05.2. Дополнительные материалы -->
+
+            <div id="unlocked-materials" hidden>
+                <!-- Раздел заполняется после прохождения заданий -->
+            </div>
+
+        </section>
+
+
+        <!-- ==================================================
+             06. ВИДЕОАРХИВ
+        =================================================== -->
+
+        <section class="page" id="page-videos" hidden>
+
+            <div class="page-heading">
+                <div class="document-meta">VID / 025</div>
+                <h1>Видеозаписи</h1>
+                <p class="page-description">
+                    Архивные фрагменты систем видеонаблюдения
+                    и видеосвязи.
+                </p>
+            </div>
+
+            <div id="videos-content"></div>
+
+        </section>
+
+
+        <!-- ==================================================
+             07. АНАЛИТИЧЕСКИЕ ЗАКЛЮЧЕНИЯ
+        =================================================== -->
+
+        <section class="page" id="page-analytics" hidden>
+
+            <div class="page-heading">
+                <div class="document-meta">ANA / 025</div>
+                <h1>Аналитические заключения</h1>
+                <p class="page-description">
+                    Результаты анализа архивных материалов.
+                </p>
+            </div>
+
+            <div id="analytics-content"></div>
+
+        </section>
+
+
+        <!-- ==================================================
+             08. РЕЕСТР РАЗРЕШЕНИЙ
+        =================================================== -->
+
+        <section class="page" id="page-permissions" hidden>
+
+            <div class="page-heading">
+                <div class="document-meta">PER-025-01</div>
+                <h1>Реестр разрешений</h1>
+                <p class="page-description">
+                    Сведения об индивидуальных разрешениях
+                    на посещение частной коллекции.
+                </p>
+            </div>
+
+            <div id="permissions-content"></div>
+
+        </section>
+
+
+        <!-- ==================================================
+             09. ПЕРЕПИСКА
+        =================================================== -->
+
+        <section class="page" id="page-correspondence" hidden>
+
+            <div class="page-heading">
+                <div class="document-meta">COR / 025</div>
+                <h1>Переписка</h1>
+                <p class="page-description">
+                    Архив служебных сообщений,
+                    имеющих отношение к расследованию.
+                </p>
+            </div>
+
+            <div id="correspondence-content"></div>
+
+        </section>
+
+
+        <!-- ==================================================
+             10. ЖУРНАЛ СОБЫТИЙ
+        =================================================== -->
+
+        <section class="page" id="page-events" hidden>
+
+            <div class="page-heading">
+                <div class="document-meta">LOG-025-01</div>
+                <h1>Журнал событий</h1>
+                <p class="page-description">
+                    Хронологическая регистрация операций
+                    информационной системы коллекции.
+                </p>
+            </div>
+
+            <div id="events-content"></div>
+
+        </section>
+
+
+        <!-- ==================================================
+             11. РЕКОНСТРУКЦИЯ ХРОНОЛОГИИ
+        =================================================== -->
+
+        <section class="page" id="page-reconstruction" hidden>
+
+            <div class="page-heading">
+                <div class="document-meta">REC-025-01</div>
+                <h1>Реконструкция событий</h1>
+                <p class="page-description">
+                    Восстановите последовательность событий
+                    на основании собранных доказательств.
+                </p>
+            </div>
+
+            <div id="reconstruction-content"></div>
+
+        </section>
+
+
+        <!-- ==================================================
+             12. ДИНАМИЧЕСКИЕ РАЗДЕЛЫ
+        =================================================== -->
+
+        <div id="dynamic-pages"></div>
+
+
+    </main>
+
+
+    <!-- ==================================================
+         13. МОДАЛЬНОЕ ОКНО ДОКУМЕНТОВ
+    =================================================== -->
+
+    <dialog class="archive-modal" id="archive-modal">
+
+        <div class="modal-header">
+
+            <span class="modal-reference" id="modal-reference">
+                АРХИВНЫЙ ДОКУМЕНТ
+            </span>
+
+            <button type="button"
+                    class="modal-close"
+                    id="modal-close"
+                    aria-label="Закрыть документ">
+                ×
+            </button>
+
+        </div>
+
+        <div class="modal-content" id="modal-content"></div>
+
+    </dialog>
+
+
+    <!-- ==================================================
+         14. СИСТЕМНЫЕ УВЕДОМЛЕНИЯ
+    =================================================== -->
+
+    <div class="system-notification"
+         id="system-notification"
+         role="status"
+         aria-live="polite"
+         hidden>
+    </div>
+
+
+    <!-- ==================================================
+         15. ПОДВАЛ САЙТА
+    =================================================== -->
+
+    <footer class="archive-footer">
+
+        <div class="footer-container">
+
+            <div class="footer-title">
+                МАТЕРИАЛЫ ОГРАНИЧЕННОГО РАСПРОСТРАНЕНИЯ
+            </div>
+
+            <div class="footer-meta">
+                ДЕЛО №025 / ЦИФРОВОЙ АРХИВ
+            </div>
+
+            <div class="footer-warning">
+                Несанкционированное распространение
+                материалов запрещено.
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
